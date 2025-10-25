@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إعلان كراميلا كيك - الهدوء والرقة</title>
+    <style>
+        /* ------------------ الألوان الهادئة والثوابت ------------------ */
+        :root {
+            --color-dark-brown: #5D4037; 
+            --color-medium-brown: #A1887F; 
+            --color-soft-beige: #F5EFE6; 
+            --color-cream: #FFFAF0;     
+            --color-soft-gold: #B8860B; 
+            --color-white: #FFFFFF;
+        }
+
+        /* ------------------ التنسيقات الأساسية والخلفية اللامعة الهادئة ------------------ */
+        body {
+            font-family: 'Times New Roman', serif; 
+            background-color: var(--color-soft-beige);
+            color: var(--color-dark-brown);
+            margin: 0;
+            padding: 0;
+            text-align: center;
+            line-height: 1.6;
+            
+            /* خلفية البريق اللامع الهادئة */
+            background-image: radial-gradient(rgba(255, 255, 255, 0.7) 1px, transparent 1px), 
+                              radial-gradient(rgba(184, 134, 11, 0.3) 2px, transparent 2px); 
+            background-size: 50px 50px, 80px 80px; 
+            animation: move-bg 20s linear infinite; 
+        }
+
+        @keyframes move-bg {
+            from { background-position: 0 0, 0 0; }
+            to { background-position: 50px 50px, 80px 80px; }
+        }
+        
+        /* ------------------ الواجهة الرئيسية (الترويسة) ------------------ */
+        header {
+            padding: 80px 20px;
+            background-color: rgba(var(--color-dark-brown), 0.03); 
+            border-bottom: 5px solid var(--color-medium-brown); 
+            position: relative;
+        }
+
+        /* تأثير النجوم البراقة الهادئة خلف العنوانين */
+        .title-container {
+            display: inline-block;
+            padding: 10px 20px;
+            border-radius: 10px;
+            background-image: radial-gradient(rgba(255, 255, 255, 0.5) 1px, transparent 1px);
+            background-size: 15px 15px;
+            animation: move-bg-small 8s linear infinite; 
+            background-color: rgba(255, 255, 255, 0.1);
+        }
+        
+        @keyframes move-bg-small {
+            from { background-position: 0 0; }
+            to { background-position: 15px 15px; }
+        }
+
+        h1, h2 {
+            font-size: 4em;
+            margin: 0;
+            color: var(--color-dark-brown); 
+            text-shadow: 0 0 5px rgba(184, 134, 11, 0.5); 
+            letter-spacing: 2px;
+            font-style: italic;
+            font-weight: bold;
+        }
+        
+        h2 {
+            font-size: 2.5em;
+            margin-top: 10px;
+        }
+
+        .tagline {
+            font-size: 1.3em;
+            font-style: italic;
+            color: var(--color-medium-brown);
+            margin-top: 20px;
+        }
+        
+        /* ------------------ زر الكعكات ------------------ */
+        .cake-button {
+            padding: 15px 40px;
+            margin: 40px 0;
+            background: linear-gradient(to right, var(--color-medium-brown), var(--color-dark-brown));
+            color: var(--color-white);
+            border: none;
+            border-radius: 50px; 
+            cursor: pointer;
+            font-size: 1.2em;
+            font-weight: bold;
+            transition: all 0.4s ease;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2); 
+        }
+
+        .cake-button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3), 0 0 20px rgba(184, 134, 11, 0.8); 
+        }
+
+        /* ------------------ معرض الكعكات ------------------ */
+        #cake-types {
+            display: none;
+            padding: 40px 20px;
+            background-color: var(--color-soft-beige); 
+        }
+        
+        .cake-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+            max-width: 1200px;
+            margin: 20px auto;
+        }
+
+        .cake-card {
+            background-color: var(--color-cream);
+            border: 1px solid var(--color-medium-brown);
+            border-radius: 15px;
+            padding: 25px;
+            width: 300px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+            text-align: center;
+            
+            background-image: linear-gradient(135deg, #FFFAE0 0%, #FFF8DC 100%);
+        }
+
+        .cake-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .cake-card h3 {
+            color: var(--color-dark-brown); 
+            border-bottom: 2px solid var(--color-soft-gold); 
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+        }
+
+        .cake-card p {
+            font-style: normal; 
+            color: var(--color-dark-brown); 
+            font-weight: 400; 
+            font-size: 1.05em; 
+        }
+
+        /* ------------------ تذييل الصفحة (انستغرام) ------------------ */
+        footer {
+            padding: 25px;
+            background-color: var(--color-dark-brown);
+            color: var(--color-white);
+            margin-top: 40px;
+        }
+
+        footer a {
+            color: var(--color-soft-gold);
+            text-decoration: none;
+            font-weight: bold;
+        }
+        
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="title-container">
+            <h1 class="main-title">Caramela Cake</h1>
+            <h2 class="main-title">كراميلا كيك</h2>
+        </div>
+        <p class="tagline">فن صناعة الكعك بأسلوب راقٍ. جودة عالية تليق بكم.</p>
+    </header>
+
+    <main>
+        <button class="cake-button" onclick="toggleCakeTypes()">
+            اضغط للتعرف على انواع الكعكات لدينا 🌟
+        </button>
+
+        <section id="cake-types">
+            <h3>قائمة الكعكات الراقية</h3>
+            <div class="cake-grid">
+                
+                <div class="cake-card">
+                    <h3>كيك مقطّع</h3>
+                    <p>التوزيع المثالي لاجتماعاتكم. قطع مرتبة بعناية، جاهزة للتمتع الفوري بالجودة العالية.</p>
+                </div>
+
+                <div class="cake-card">
+                    <h3>كيك بطعم السفن أب</h3>
+                    <p>مزيج تقليدي فريد يجمع بين النكهة الحلوة اللذيذة واللمسة الفوارة المنعشة.</p>
+                </div>
+
+                <div class="cake-card">
+                    <h3>كيك بركاني</h3>
+                    <p>تجربة عميقة وغنية. شوكولاتة ذائبة تتدفق ببطء لتقديم مذاق الشوكولاتة الأسمى.</p>
+                </div>
+
+                <div class="cake-card">
+                    <h3>كيك حسب الشكل المطلوب</h3>
+                    <p>نحن نصمم كعكات تعكس رؤيتكم بدقة فنية، مع الحفاظ على المذاق الرفيع والراقي.</p>
+                </div>
+
+                <div class="cake-card">
+                    <h3>كيك عادي</h3>
+                    <p>الطعم المميز النقي الذي لا يخطئ. أساس متين من المذاق التقليدي الدافئ.</p>
+                </div>
+
+                <div class="cake-card">
+                    <h3>كيك عيد ميلاد</h3>
+                    <p>تصاميم راقية وأنيقة تضفي رونقاً تقليدياً على مناسباتكم السعيدة.</p>
+                </div>
+
+                <div class="cake-card">
+                    <h3>كيك أعراس</h3>
+                    <p>كعكات زفاف فاخرة بتفاصيل دقيقة. فخامة المذاق المتميز ليومكم الأبدي.</p>
+                </div>
+
+                <div class="cake-card">
+                    <h3>كيك شوكولاتة</h3>
+                    <p>التميز في النكهة. كعكة شوكولاتة غنية وكثيفة، توازن مثالي للذوق الرفيع.</p>
+                </div>
+
+                <div class="cake-card">
+                    <h3>كيك مع إضافة صورتك</h3>
+                    <p>مزيج من التقاليد والتعبير الشخصي. اجعلوا ذكرياتكم جزءاً لذيذاً من الكعكة.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <script>
+            function toggleCakeTypes() {
+                var cakeTypesSection = document.getElementById('cake-types');
+                if (cakeTypesSection.style.display === 'none' || cakeTypesSection.style.display === '') {
+                    cakeTypesSection.style.display = 'block';
+                } else {
+                    cakeTypesSection.style.display = 'none';
+                }
+            }
+        </script>
+
+    </main>
+
+    <footer>
+        <p>تواصَل معنا لتجربة الأناقة واللذاذة:</p>
+        <p>
+            تابعونا على إنستغرام: 
+            <a href="https://www.instagram.com/cake_cramela?igsh=MWlnendoOHA2cjZiag==" target="_blank">
+                @cake_cramela
+            </a>
+        </p>
+    </footer>
+
+</body>
+</html>
